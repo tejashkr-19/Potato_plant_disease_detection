@@ -1,0 +1,27 @@
+# Environments
+venv/
+.venv
+env/
+ENV/
+
+# Database and user uploads (runtime generated)
+potato_app.db
+user_images/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

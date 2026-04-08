@@ -1,0 +1,27 @@
+# Core machine learning libraries
+tensorflow==2.19.0
+keras==3.5.0
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.2
+
+# Image processing
+opencv-python==4.10.0.84
+Pillow==10.4.0
+
+# Streamlit app framework
+streamlit==1.39.0
+
+# Optional utilities (recommended)
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# If you’re using GPU (optional, skip if not)
+# tensorflow[and-cuda]==2.19.0
+streamlit-option-menu==0.4.0
+
+
+pillow==10.3.0
+opencv-python-headless==4.8.1.78
+protobuf==4.25.3
+h5py==3.11.0
